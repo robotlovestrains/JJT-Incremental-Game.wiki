@@ -14,5 +14,5 @@ The Game Is based off of [JJT Difficulty Chart](https://jtohs-joke-towers.fandom
 
 The Main Tree (Note this is getting added later)
 
-[The Community Tree](https://galaxy.click) (Not Ready Yet)
+[The Community Tree](https://github.com/robotlovestrains/JJT-Incremental-Game/wiki/The-Community-Tree)
 
